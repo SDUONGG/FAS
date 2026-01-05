@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="img-bulb" onclick="clickImage()" src="/images/pic_bulbon.gif" alt="">
+
+
+    <script>
+        let power = "on"
+        function clickImage(){
+            console.log("Click to the image!")
+            let imgBulb = document.getElementById("img-bulb")
+            if (power == "on"){
+            console.log(imgBulb.src)
+            imgBulb.src = "/images/pic_bulboff.gif"
+            power ="off"
+        }   else{
+            console.log(imgBulb.src)
+            imgBulb.src = "/images/pic_bulbon.gif"
+            power ="on"
+        }
+    }
+
+
+
+        
+    </script>
+</body>
+</html>

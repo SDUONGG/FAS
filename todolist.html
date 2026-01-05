@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/todolist.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📝 My Todo List</h1>
+
+        <!-- Add Task Section -->
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Enter a new task...">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <!-- Todo List -->
+        <ul id="todoList">
+            <li>
+                <input type="checkbox">
+                <span>Learn HTML basics</span>
+                <button class="delete-btn">✕</button>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span>Learn CSS styling</span>
+                <button class="delete-btn">✕</button>
+            </li>
+            <li class="completed">
+                <input type="checkbox" checked>
+                <span>Setup project files</span>
+                <button class="delete-btn">✕</button>
+            </li>
+        </ul>
+
+        <!-- Footer -->
+        <div class="footer">
+            <span id="taskCount">2 tasks remaining</span>
+            <button id="clearBtn">Clear Completed</button>
+        </div>
+    </div>
+
+    <script src="js/todolist.js"></script>
+</body>
+
+</html>
